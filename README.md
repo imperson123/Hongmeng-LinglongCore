@@ -646,7 +646,13 @@ Contributions are welcome!
 
 ## License
 
-仓库根目录采用 [MIT License](LICENSE)。第三方依赖、源码及预编译库可能具有独立许可证，使用和再分发时须遵守对应条款。
+本项目自主研发的源代码采用 Apache License 2.0 开源协议。
+
+本项目此前依据 MIT License 发布的版本继续保留其原有授权，详见 LICENSE-MIT。
+
+项目自主创作的技术文档及参赛展示材料采用 CC BY-SA 4.0 协议。
+
+第三方开源组件、模型权重及相关资源继续遵循各自的原始许可证和版权声明。
 
 ---
 
